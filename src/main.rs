@@ -139,8 +139,8 @@ fn main() {
      move_around();
 
      let circle = Shape::Circle(4.0);
-     let square = Shape::Square(5.0);
-     let rectangle = Shape::Rectangle(5.0, 4.0);
+     let _square = Shape::Square(5.0);
+     let _rectangle = Shape::Rectangle(5.0, 4.0);
 
      println!("The area of a circle is {}", calculate_area(circle));
 
