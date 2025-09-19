@@ -1,6 +1,13 @@
 use std::fs;
 
+pub mod practice;
+pub use practice::*;
+
 fn main() {
+
+    // fibbonacci
+
+    println!("The result of fibbonacci is {}", practice::fibbonacci(4));
     // integer type
     let x = 1;
     let mut a = 0;
